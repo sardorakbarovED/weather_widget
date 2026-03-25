@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Weather Widget</title>
+</head>
+
+<body>
+    <main>
+        <div class="container">
+            <div class="widget">
+                <div class="widget-main">
+                    <div class="city">Andijan</div>
+                    <div class="datetime">Monday , March 23, 2026</div>
+                    <hr>
+                    <div class="weather-icon">
+                        <img src="src/sun.png" alt="">
+                    </div>
+                    <div class="temperature">25</div>
+                    <div class="description">Sunny</div>
+                    <hr>
+                </div>
+                <div class="widget-footer">
+                    <div class="humidity">
+                        <div class="humidity-label">Humidity</div>
+                        <div class="humidity value">40%</div>
+                    </div>
+                    <div class="wind">
+                        <div class="wind-label">Wind</div>
+                        <div class="wind value">10km/h</div>
+                    </div>
+                    <div class="feels-like">
+                        <div class="feels-like-label">Feels like</div>
+                        <div class="feels-like value">25°C</div>
+                    </div>
+                </div>
+                <hr>
+                <div class="form">
+
+                    <input type="text" name="city" id="city" placeholder="City">
+                    <button type="submit" onclick="getWeather()">Search</button>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
